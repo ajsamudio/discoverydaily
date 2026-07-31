@@ -6,6 +6,9 @@
 # ---------------------------------------------------------------
 product/
 
+# Local tool settings — contains absolute home paths, which carry the account name.
+.claude/settings.local.json
+
 # Tooling
 node_modules/
 .vercel

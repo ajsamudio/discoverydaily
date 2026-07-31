@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------
+# THE PRODUCT. Never commit, never deploy.
+# These are the paid files. Anything in the repo is public on the
+# live site by URL, whether or not it's linked. Delivery happens
+# through Stripe, not from this folder.
+# ---------------------------------------------------------------
+product/
+
+# Tooling
+node_modules/
+.vercel
+.env
+.env.*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/

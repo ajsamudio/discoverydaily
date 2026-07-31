@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" width="980" height="400">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"  stop-color="#57bdf5"/>
+      <stop offset="55%" stop-color="#2b93da"/>
+      <stop offset="100%" stop-color="#1a72b8"/>
+    </linearGradient>
+    <clipPath id="clipA"><circle cx="110" cy="100" r="64"/></clipPath>
+    <clipPath id="clipB"><circle cx="110" cy="100" r="64"/></clipPath>
+    <clipPath id="clipC"><circle cx="110" cy="100" r="64"/></clipPath>
+
+    <g id="limbsBack">
+      <g stroke="#12395c" stroke-width="9" stroke-linecap="round">
+        <path d="M92 158 L84 192"/><path d="M128 158 L136 192"/>
+      </g>
+      <g stroke="#12395c" stroke-width="6.5">
+        <ellipse cx="78" cy="199" rx="19" ry="11.5" fill="#ef4b3f"/>
+        <ellipse cx="142" cy="199" rx="19" ry="11.5" fill="#ef4b3f"/>
+      </g>
+    </g>
+    <g id="armL" stroke="#12395c" stroke-width="9" stroke-linecap="round">
+      <path d="M48 105 L24 120"/><circle cx="15" cy="124" r="12" fill="#fff" stroke-width="6"/>
+    </g>
+    <g id="armR" stroke="#12395c" stroke-width="9" stroke-linecap="round">
+      <path d="M172 105 L196 120"/><circle cx="205" cy="124" r="12" fill="#fff" stroke-width="6"/>
+    </g>
+    <g id="land" fill="#43c74f" stroke="#12395c" stroke-width="2.8"
+       stroke-linejoin="round" stroke-linecap="round">
+            <path d="M91.3 45.8L88.6 48.6L85.7 49.6L82.2 51.0L80.4 53.4L82.3 56.0L81.2 59.7L83.4 57.4L86.1 55.8L87.9 53.2L91.0 51.7L91.3 54.9L93.9 57.0L95.3 60.0L93.1 62.2L89.6 62.4L86.2 63.0L83.6 64.8L87.5 63.2L88.2 66.7L85.9 68.5L82.7 67.8L80.5 69.8L77.4 71.7L75.3 74.9L72.2 76.4L69.4 78.8L69.0 81.8L68.1 84.8L67.4 81.5L66.5 78.5L63.2 78.5L60.0 78.0L58.1 81.1L56.8 84.3L56.5 87.4L59.5 88.8L62.0 87.2L60.9 90.6L61.2 93.6L63.1 96.0L62.0 99.0L62.9 102.0L66.1 102.6L68.9 101.3L72.0 100.5L71.4 104.1L72.9 101.3L75.5 103.2L79.4 103.7L81.6 106.4L83.7 108.6L87.2 109.9L90.5 111.8L91.8 114.9L93.8 117.3L97.9 119.0L101.7 120.6L105.0 121.5L108.2 123.1L108.8 127.0L106.0 130.2L104.8 133.5L103.9 137.2L102.0 139.6L98.5 140.6L95.6 142.2L94.2 146.2L92.1 148.4L88.7 148.1L87.2 150.9L86.3 153.9L87.4 157.3L84.3 156.8L81.9 154.9L80.4 151.6L78.0 148.8L77.2 144.8L75.9 142.0L75.2 137.7L74.5 134.2L71.0 130.4L68.6 128.2L66.2 123.5L64.8 120.7L63.0 117.0L63.3 113.2L65.1 110.7L66.2 107.8L65.8 104.5L62.8 102.9L61.0 100.2L60.0 97.1L58.1 94.6L56.8 91.6L54.4 89.6L53.1 86.6L53.3 83.4L54.0 80.0L54.6 76.6L55.2 73.4L56.3 70.4L54.9 73.2L53.8 76.8L53.1 79.9L53.5 76.8L54.0 73.8L55.5 70.5L57.0 67.5L58.4 64.3L60.2 61.4L62.4 58.8L65.2 56.1L67.3 54.0L69.7 51.6L72.1 49.5L74.9 47.4L77.5 45.3L80.7 43.2L83.5 41.8L86.3 40.6L89.1 39.5L92.0 38.6L89.0 40.4L87.2 43.3L89.0 45.9L91.7 44.4Z"/>
+            <path d="M97.1 37.3L94.0 38.0L97.5 37.2L101.1 36.6L104.2 36.3L107.8 36.0L112.3 36.0L117.4 36.4L114.2 36.1L118.1 36.5L121.7 37.1L124.7 37.7L127.8 38.5L131.0 39.5L134.3 40.8L137.2 42.1L134.1 40.7L137.4 42.2L140.3 43.6L144.0 45.8L147.6 48.2L150.4 50.4L153.4 53.0L155.7 55.2L158.5 58.2L161.1 61.5L163.3 64.6L165.2 67.6L166.9 70.7L168.4 73.9L169.7 77.1L168.6 74.3L167.3 71.5L165.8 68.6L164.2 65.9L166.3 69.5L168.1 73.1L169.3 75.8L170.5 79.1L171.4 82.1L170.5 79.1L169.2 75.7L167.8 72.6L165.1 70.7L166.4 73.5L168.2 76.0L167.5 73.0L169.1 75.6L170.2 78.7L171.1 82.0L171.5 85.3L171.4 88.5L169.5 85.9L167.8 83.3L165.9 80.1L163.9 77.8L162.1 75.4L163.3 78.8L165.1 81.5L167.0 84.5L168.6 87.1L170.5 89.9L172.9 91.8L173.2 96.5L173.1 99.8L172.4 103.6L171.7 106.8L171.1 110.1L170.7 113.3L170.4 117.2L169.4 120.9L167.8 123.9L166.1 126.8L165.2 129.8L163.2 132.6L161.7 135.4L159.3 138.4L157.0 140.8L154.4 142.4L153.3 139.3L153.8 135.6L153.9 132.1L154.1 128.6L155.4 125.8L156.3 122.8L156.3 119.4L154.5 115.8L153.9 112.6L154.2 109.4L150.9 108.9L148.0 107.4L145.2 108.9L141.9 109.7L138.5 111.1L135.1 109.5L132.6 107.6L130.8 105.0L128.4 102.4L128.5 99.1L128.4 95.8L127.4 92.7L128.6 89.9L130.2 86.1L132.9 83.2L132.9 79.6L134.4 76.7L137.6 76.8L141.0 74.4L144.1 73.6L147.0 75.1L150.0 76.7L153.3 77.9L154.3 75.0L157.4 75.2L160.5 74.2L159.7 70.8L158.3 68.1L155.6 69.7L152.9 67.7L153.7 64.3L156.4 62.5L153.7 60.8L151.7 58.5L152.4 61.7L152.0 65.0L151.3 68.2L153.3 71.2L150.7 69.4L148.5 67.2L145.6 65.9L142.7 64.3L144.9 66.9L147.9 68.0L148.7 71.1L146.5 68.8L143.6 67.7L140.6 67.1L138.7 69.4L137.5 72.4L136.1 75.5L132.8 75.5L130.6 73.4L129.9 70.1L133.0 68.9L134.1 66.0L131.1 64.6L133.7 62.0L134.5 58.6L133.6 55.7L136.3 57.3L139.4 56.0L139.0 52.9L136.3 51.4L133.8 49.6L136.0 52.9L137.0 56.0L133.4 53.8L128.9 52.1L128.9 48.8L127.7 45.9L130.9 44.8L134.4 45.2L136.7 47.3L134.8 44.9L133.0 42.3L130.4 40.8L134.8 41.8L131.7 40.5L128.6 39.7L125.7 38.6L122.6 37.8L119.1 37.1L115.9 36.3L112.7 36.1L108.8 36.0L105.3 36.2L101.7 36.5L97.9 37.2Z"/>
+            <path d="M106.5 163.9L103.0 163.6L99.9 163.2L96.9 162.6L94.0 162.0L97.1 162.7L100.1 163.2L103.2 163.6L106.3 163.9L109.3 164.0L112.7 163.9L115.9 163.7L119.0 163.4L122.1 162.8L125.1 162.2L128.0 161.4L131.5 160.3L134.5 159.1L131.4 160.3L134.3 159.2L131.3 160.3L128.4 161.3L125.3 162.1L121.9 162.9L118.6 163.4L115.6 163.8L112.2 164.0L109.1 164.0L105.8 163.9L102.7 163.6L105.9 163.9Z"/>
+            <path d="M110.9 40.8L113.1 43.0L114.2 45.9L112.6 49.2L108.9 51.0L106.4 52.8L104.8 55.3L102.0 54.1L101.3 50.5L103.6 48.0L103.3 44.9L103.9 41.9L107.0 41.3L110.9 40.8Z"/>
+            <path d="M171.9 116.2L171.0 119.2L170.0 122.2L168.6 125.7L167.1 128.9L168.2 126.0L169.4 122.8L170.6 119.7L171.9 116.1Z"/>
+          </g>
+    <g id="faceIdle">
+      <ellipse cx="97"  cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <ellipse cx="125" cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <circle cx="97" cy="93" r="6.4" fill="#12395c"/><circle cx="125" cy="93" r="6.4" fill="#12395c"/>
+      <circle cx="94.7" cy="90.6" r="2.3" fill="#fff"/><circle cx="122.7" cy="90.6" r="2.3" fill="#fff"/>
+    </g>
+  </defs>
+
+  <rect width="980" height="400" fill="#f6f3eb"/>
+  <text x="490" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="21"
+        font-weight="700" fill="#163a5f">Dot — the mini-Earth navigator</text>
+
+  <!-- 1. IDLE -->
+  <g transform="translate(60,58) scale(.86)">
+    <use href="#limbsBack"/><use href="#armL"/><use href="#armR"/>
+    <circle cx="110" cy="100" r="64" fill="url(#ocean)" stroke="#12395c" stroke-width="7.5"/>
+    <g clip-path="url(#clipA)"><use href="#land"/></g>
+    <ellipse cx="80" cy="62" rx="24" ry="15" fill="#fff" opacity=".16" transform="rotate(-28 80 62)"/>
+    <use href="#faceIdle"/>
+    <path d="M99 121 Q111 134 123 120" fill="none" stroke="#12395c" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <text x="155" y="366" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5"
+        font-weight="700" letter-spacing="1.4" fill="#617080">IDLE BOB + BLINK</text>
+
+  <!-- 2. WAVE -->
+  <g transform="translate(340,58) scale(.86)">
+    <use href="#limbsBack"/><use href="#armL"/>
+    <use href="#armR" transform="rotate(-62 172 105)"/>
+    <circle cx="110" cy="100" r="64" fill="url(#ocean)" stroke="#12395c" stroke-width="7.5"/>
+    <g clip-path="url(#clipB)"><use href="#land"/></g>
+    <ellipse cx="80" cy="62" rx="24" ry="15" fill="#fff" opacity=".16" transform="rotate(-28 80 62)"/>
+    <g>
+      <ellipse cx="97"  cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <ellipse cx="125" cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <circle cx="100" cy="91" r="6.4" fill="#12395c"/><circle cx="128" cy="91" r="6.4" fill="#12395c"/>
+      <circle cx="97.7" cy="88.6" r="2.3" fill="#fff"/><circle cx="125.7" cy="88.6" r="2.3" fill="#fff"/>
+    </g>
+    <path d="M96 118 Q111 141 126 117" fill="none" stroke="#12395c" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <text x="435" y="366" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5"
+        font-weight="700" letter-spacing="1.4" fill="#617080">HOVER → WAVE + GRIN</text>
+
+  <!-- 3. CAPTION POINT -->
+  <g transform="translate(620,58) scale(.86)">
+    <use href="#limbsBack"/>
+    <use href="#armL" transform="rotate(52 48 105)"/>
+    <use href="#armR"/>
+    <circle cx="110" cy="100" r="64" fill="url(#ocean)" stroke="#12395c" stroke-width="7.5"/>
+    <g clip-path="url(#clipC)"><use href="#land"/></g>
+    <ellipse cx="80" cy="62" rx="24" ry="15" fill="#fff" opacity=".16" transform="rotate(-28 80 62)"/>
+    <g>
+      <ellipse cx="97"  cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <ellipse cx="125" cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+      <circle cx="92" cy="90" r="6.4" fill="#12395c"/><circle cx="120" cy="90" r="6.4" fill="#12395c"/>
+      <circle cx="89.7" cy="87.6" r="2.3" fill="#fff"/><circle cx="117.7" cy="87.6" r="2.3" fill="#fff"/>
+    </g>
+    <path d="M99 121 Q111 134 123 120" fill="none" stroke="#12395c" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(646,60)">
+    <rect x="0" y="0" width="236" height="52" rx="14" fill="#fffdfa" stroke="#163a5f" stroke-width="2"/>
+    <path d="M30 52 l0 14 l16 -14 z" fill="#fffdfa" stroke="#163a5f" stroke-width="2"/>
+    <text x="16" y="22" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#163a5f">This one's my favourite —</text>
+    <text x="16" y="40" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#163a5f">five pages, no login.</text>
+  </g>
+  <text x="715" y="366" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5"
+        font-weight="700" letter-spacing="1.4" fill="#617080">CAPTION POINT (SHOP IN VIEW)</text>
+</svg>

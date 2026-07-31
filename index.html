@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discovery Daily 365 — History, Drawn Daily</title>
+  <meta name="description" content="Original animated history & mythology. Researched, fact-checked, hand-designed printables — no account needed, delivered to your email.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23167e79'/><circle cx='72' cy='30' r='12' fill='%23d79728'/></svg>">
+</head>
+<body>
+
+  <!-- ======= DOT — the mini-Earth navigator. Follows you down the page. ======= -->
+  <div id="dot-layer" aria-hidden="true">
+    <div id="dot-bubble"><span></span></div>
+    <div id="dot" title="Hi, I'm Dot">
+      <svg viewBox="0 0 220 250" width="100%" height="100%">
+        <defs>
+          <linearGradient id="dotOcean" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%"  stop-color="#57bdf5"/>
+            <stop offset="55%" stop-color="#2b93da"/>
+            <stop offset="100%" stop-color="#1a72b8"/>
+          </linearGradient>
+          <clipPath id="dotClip"><circle cx="110" cy="100" r="64"/></clipPath>
+        </defs>
+
+        <!-- limbs sit behind the body; each leg carries its own shoe so they swing together -->
+        <g id="d-legs" stroke="#12395c" fill="none" stroke-linecap="round">
+          <g id="d-leg-l">
+            <path d="M92 158 L84 192" stroke-width="9"/>
+            <ellipse cx="78" cy="199" rx="19" ry="11.5" fill="#ef4b3f" stroke-width="6.5"/>
+          </g>
+          <g id="d-leg-r">
+            <path d="M128 158 L136 192" stroke-width="9"/>
+            <ellipse cx="142" cy="199" rx="19" ry="11.5" fill="#ef4b3f" stroke-width="6.5"/>
+          </g>
+        </g>
+        <!-- Shoulders mount at the SIDES, not the underside: arms are drawn behind the
+             body, so a low shoulder would hide a raised arm and leave a floating hand. -->
+        <g id="d-arm-l" stroke="#12395c" stroke-width="9" stroke-linecap="round">
+          <path d="M48 105 L24 120"/>
+          <circle cx="15" cy="124" r="12" fill="#fff" stroke-width="6"/>
+        </g>
+        <g id="d-arm-r" stroke="#12395c" stroke-width="9" stroke-linecap="round">
+          <path d="M172 105 L196 120"/>
+          <circle cx="205" cy="124" r="12" fill="#fff" stroke-width="6"/>
+        </g>
+
+        <!-- body -->
+        <g id="d-body">
+          <circle cx="110" cy="100" r="64" fill="url(#dotOcean)" stroke="#12395c" stroke-width="7.5"/>
+          <!-- Real geography: the Atlantic-facing hemisphere.
+               Americas at the left limb, Europe/Africa centre-right, Asia curving off the edge. -->
+          <g clip-path="url(#dotClip)" fill="#43c74f" stroke="#12395c" stroke-width="2.8"
+             stroke-linejoin="round" stroke-linecap="round">
+            <path d="M91.3 45.8L88.6 48.6L85.7 49.6L82.2 51.0L80.4 53.4L82.3 56.0L81.2 59.7L83.4 57.4L86.1 55.8L87.9 53.2L91.0 51.7L91.3 54.9L93.9 57.0L95.3 60.0L93.1 62.2L89.6 62.4L86.2 63.0L83.6 64.8L87.5 63.2L88.2 66.7L85.9 68.5L82.7 67.8L80.5 69.8L77.4 71.7L75.3 74.9L72.2 76.4L69.4 78.8L69.0 81.8L68.1 84.8L67.4 81.5L66.5 78.5L63.2 78.5L60.0 78.0L58.1 81.1L56.8 84.3L56.5 87.4L59.5 88.8L62.0 87.2L60.9 90.6L61.2 93.6L63.1 96.0L62.0 99.0L62.9 102.0L66.1 102.6L68.9 101.3L72.0 100.5L71.4 104.1L72.9 101.3L75.5 103.2L79.4 103.7L81.6 106.4L83.7 108.6L87.2 109.9L90.5 111.8L91.8 114.9L93.8 117.3L97.9 119.0L101.7 120.6L105.0 121.5L108.2 123.1L108.8 127.0L106.0 130.2L104.8 133.5L103.9 137.2L102.0 139.6L98.5 140.6L95.6 142.2L94.2 146.2L92.1 148.4L88.7 148.1L87.2 150.9L86.3 153.9L87.4 157.3L84.3 156.8L81.9 154.9L80.4 151.6L78.0 148.8L77.2 144.8L75.9 142.0L75.2 137.7L74.5 134.2L71.0 130.4L68.6 128.2L66.2 123.5L64.8 120.7L63.0 117.0L63.3 113.2L65.1 110.7L66.2 107.8L65.8 104.5L62.8 102.9L61.0 100.2L60.0 97.1L58.1 94.6L56.8 91.6L54.4 89.6L53.1 86.6L53.3 83.4L54.0 80.0L54.6 76.6L55.2 73.4L56.3 70.4L54.9 73.2L53.8 76.8L53.1 79.9L53.5 76.8L54.0 73.8L55.5 70.5L57.0 67.5L58.4 64.3L60.2 61.4L62.4 58.8L65.2 56.1L67.3 54.0L69.7 51.6L72.1 49.5L74.9 47.4L77.5 45.3L80.7 43.2L83.5 41.8L86.3 40.6L89.1 39.5L92.0 38.6L89.0 40.4L87.2 43.3L89.0 45.9L91.7 44.4Z"/>
+            <path d="M97.1 37.3L94.0 38.0L97.5 37.2L101.1 36.6L104.2 36.3L107.8 36.0L112.3 36.0L117.4 36.4L114.2 36.1L118.1 36.5L121.7 37.1L124.7 37.7L127.8 38.5L131.0 39.5L134.3 40.8L137.2 42.1L134.1 40.7L137.4 42.2L140.3 43.6L144.0 45.8L147.6 48.2L150.4 50.4L153.4 53.0L155.7 55.2L158.5 58.2L161.1 61.5L163.3 64.6L165.2 67.6L166.9 70.7L168.4 73.9L169.7 77.1L168.6 74.3L167.3 71.5L165.8 68.6L164.2 65.9L166.3 69.5L168.1 73.1L169.3 75.8L170.5 79.1L171.4 82.1L170.5 79.1L169.2 75.7L167.8 72.6L165.1 70.7L166.4 73.5L168.2 76.0L167.5 73.0L169.1 75.6L170.2 78.7L171.1 82.0L171.5 85.3L171.4 88.5L169.5 85.9L167.8 83.3L165.9 80.1L163.9 77.8L162.1 75.4L163.3 78.8L165.1 81.5L167.0 84.5L168.6 87.1L170.5 89.9L172.9 91.8L173.2 96.5L173.1 99.8L172.4 103.6L171.7 106.8L171.1 110.1L170.7 113.3L170.4 117.2L169.4 120.9L167.8 123.9L166.1 126.8L165.2 129.8L163.2 132.6L161.7 135.4L159.3 138.4L157.0 140.8L154.4 142.4L153.3 139.3L153.8 135.6L153.9 132.1L154.1 128.6L155.4 125.8L156.3 122.8L156.3 119.4L154.5 115.8L153.9 112.6L154.2 109.4L150.9 108.9L148.0 107.4L145.2 108.9L141.9 109.7L138.5 111.1L135.1 109.5L132.6 107.6L130.8 105.0L128.4 102.4L128.5 99.1L128.4 95.8L127.4 92.7L128.6 89.9L130.2 86.1L132.9 83.2L132.9 79.6L134.4 76.7L137.6 76.8L141.0 74.4L144.1 73.6L147.0 75.1L150.0 76.7L153.3 77.9L154.3 75.0L157.4 75.2L160.5 74.2L159.7 70.8L158.3 68.1L155.6 69.7L152.9 67.7L153.7 64.3L156.4 62.5L153.7 60.8L151.7 58.5L152.4 61.7L152.0 65.0L151.3 68.2L153.3 71.2L150.7 69.4L148.5 67.2L145.6 65.9L142.7 64.3L144.9 66.9L147.9 68.0L148.7 71.1L146.5 68.8L143.6 67.7L140.6 67.1L138.7 69.4L137.5 72.4L136.1 75.5L132.8 75.5L130.6 73.4L129.9 70.1L133.0 68.9L134.1 66.0L131.1 64.6L133.7 62.0L134.5 58.6L133.6 55.7L136.3 57.3L139.4 56.0L139.0 52.9L136.3 51.4L133.8 49.6L136.0 52.9L137.0 56.0L133.4 53.8L128.9 52.1L128.9 48.8L127.7 45.9L130.9 44.8L134.4 45.2L136.7 47.3L134.8 44.9L133.0 42.3L130.4 40.8L134.8 41.8L131.7 40.5L128.6 39.7L125.7 38.6L122.6 37.8L119.1 37.1L115.9 36.3L112.7 36.1L108.8 36.0L105.3 36.2L101.7 36.5L97.9 37.2Z"/>
+            <path d="M106.5 163.9L103.0 163.6L99.9 163.2L96.9 162.6L94.0 162.0L97.1 162.7L100.1 163.2L103.2 163.6L106.3 163.9L109.3 164.0L112.7 163.9L115.9 163.7L119.0 163.4L122.1 162.8L125.1 162.2L128.0 161.4L131.5 160.3L134.5 159.1L131.4 160.3L134.3 159.2L131.3 160.3L128.4 161.3L125.3 162.1L121.9 162.9L118.6 163.4L115.6 163.8L112.2 164.0L109.1 164.0L105.8 163.9L102.7 163.6L105.9 163.9Z"/>
+            <path d="M110.9 40.8L113.1 43.0L114.2 45.9L112.6 49.2L108.9 51.0L106.4 52.8L104.8 55.3L102.0 54.1L101.3 50.5L103.6 48.0L103.3 44.9L103.9 41.9L107.0 41.3L110.9 40.8Z"/>
+            <path d="M171.9 116.2L171.0 119.2L170.0 122.2L168.6 125.7L167.1 128.9L168.2 126.0L169.4 122.8L170.6 119.7L171.9 116.1Z"/>
+          </g>
+          <!-- gloss -->
+          <ellipse cx="80" cy="62" rx="24" ry="15" fill="#fff" opacity=".14" transform="rotate(-28 80 62)"/>
+        </g>
+
+        <!-- face -->
+        <g id="d-face">
+          <g id="d-eyegroup">
+            <g id="d-eyes">
+              <ellipse cx="97"  cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+              <ellipse cx="125" cy="92" rx="13.5" ry="14.5" fill="#fff" stroke="#12395c" stroke-width="5"/>
+            </g>
+            <g id="d-pupils">
+              <circle cx="97"  cy="93" r="6.4" fill="#12395c"/>
+              <circle cx="125" cy="93" r="6.4" fill="#12395c"/>
+              <circle cx="94.7" cy="90.6" r="2.3" fill="#fff"/>
+              <circle cx="122.7" cy="90.6" r="2.3" fill="#fff"/>
+            </g>
+          </g>
+          <path id="d-mouth" d="M99 121 Q111 134 123 120" fill="none"
+                stroke="#12395c" stroke-width="5.5" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ======= NAV ======= -->
+  <nav id="nav">
+    <a class="brand" href="#top">
+      <span class="brand-dot" aria-hidden="true"></span>
+      Discovery<b>Daily</b>365
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#shop">Shop</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO / GLOBE ======= -->
+  <header id="top" class="hero">
+    <canvas id="globe"></canvas>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Original animated history &amp; mythology</p>
+      <h1>Every story on Earth,<br><em>drawn daily.</em></h1>
+      <p class="sub">Forgotten wars, half-remembered myths, and the people history skipped —
+      researched, fact-checked, and told in hand-drawn doodles. Now as printables you can hold.</p>
+      <div class="cta-row">
+        <a class="btn gold" href="#shop">Get the Greek Myth Bundle — $4.99</a>
+        <a class="btn ghost" href="#features">Explore ↓</a>
+      </div>
+      <p class="hero-hint">Drag the globe · click <b>Dot</b> to say hello — Dot follows you down</p>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main>
+
+    <!-- ======= MARQUEE STRIP ======= -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>TROY</span><i>✦</i><span>ODYSSEUS</span><i>✦</i><span>AGAMEMNON</span><i>✦</i>
+        <span>LAPU-LAPU</span><i>✦</i><span>ZEUS</span><i>✦</i><span>48 LAWS</span><i>✦</i>
+        <span>HERCULES</span><i>✦</i><span>MEDUSA</span><i>✦</i><span>POSEIDON</span><i>✦</i>
+        <span>TROY</span><i>✦</i><span>ODYSSEUS</span><i>✦</i><span>AGAMEMNON</span><i>✦</i>
+        <span>LAPU-LAPU</span><i>✦</i><span>ZEUS</span><i>✦</i><span>48 LAWS</span><i>✦</i>
+        <span>HERCULES</span><i>✦</i><span>MEDUSA</span><i>✦</i><span>POSEIDON</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ======= FEATURES ======= -->
+    <section id="features" class="wrap">
+      <p class="kicker">Why people stay</p>
+      <h2>History you can check.<br>Design you can print.</h2>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="feat-ico" aria-hidden="true">📜</div>
+          <h3>Researched, then fact-checked</h3>
+          <p>Every script passes a source check before it's voiced. Our viewers argue about
+          Pausanias in the comments — we write for them. Every printable ships with its
+          sources page, because accuracy <em>is</em> the brand.</p>
+        </article>
+        <article class="feat">
+          <div class="feat-ico" aria-hidden="true">✏️</div>
+          <h3>Hand-designed, not AI slop</h3>
+          <p>Original layouts, hand-written copy, one coherent visual system. The family
+          trees, war maps and timelines are information design — made to be pinned above a
+          desk, not left in a downloads folder.</p>
+        </article>
+        <article class="feat">
+          <div class="feat-ico" aria-hidden="true">🔓</div>
+          <h3>No account. No login. Ever.</h3>
+          <p>Buy as a guest: enter your email, pay through Stripe, get your files instantly.
+          We never see your card, you never make a password, and there's nothing here to hack.</p>
+        </article>
+        <article class="feat">
+          <div class="feat-ico" aria-hidden="true">🖨️</div>
+          <h3>Print-ready at 400 DPI</h3>
+          <p>US Letter and A4 PDFs above print-shop spec, plus a phone wallpaper. Print at
+          100% on cardstock and the 7.5pt footnotes stay sharp.</p>
+        </article>
+        <article class="feat">
+          <div class="feat-ico" aria-hidden="true">🎬</div>
+          <h3>The stories are free, forever</h3>
+          <p>The videos stay public on Facebook &amp; YouTube — that's the deal. The shop
+          exists for the people who want the reference in their hands.</p>
+        </article>
+        <article class="feat feat-dot">
+          <div class="feat-ico" aria-hidden="true">🌍</div>
+          <h3>Guided by Dot</h3>
+          <p>The small blue planet walking alongside you is Dot. Dot has been to every story
+          we've told — Troy, Mactan, the Underworld — and has opinions about all of them.
+          Go on, give Dot a click.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======= SHOP ======= -->
+    <section id="shop" class="shop">
+      <div class="wrap shop-inner">
+        <div class="shop-copy">
+          <p class="kicker light">First release</p>
+          <h2>The Greek Myth<br>Family Tree &amp; Cheat Sheet</h2>
+          <p class="shop-sub">Five pages for adults who remember the names but not the
+          relationships. Useful beside a book, a classroom, or the series everyone's watching.</p>
+          <ul class="shop-list">
+            <li>The complete Olympian family tree</li>
+            <li>Who-is-who: god, domain, symbol, one-line story hook</li>
+            <li>The Trojan War relationship map</li>
+            <li>A timeline from the Titans to Odysseus</li>
+            <li>Sources &amp; further-reading page</li>
+          </ul>
+          <div class="cta-row">
+            <!-- Paste the Stripe Payment Link URL into href when live -->
+            <a class="btn gold big" id="buy-btn" href="#" data-stripe="PASTE_STRIPE_PAYMENT_LINK_HERE">Buy now — $4.99</a>
+            <span class="shop-note">Guest checkout · instant email delivery · US&nbsp;Letter + A4 + wallpaper<br>
+            Digital download — <a href="refunds.html">all sales final</a> · <a href="terms.html">Terms</a></span>
+          </div>
+        </div>
+        <div class="shop-art" aria-hidden="true">
+          <div class="sheet s1"></div>
+          <div class="sheet s2"></div>
+          <div class="sheet s3">
+            <span class="sheet-title">OLYMPIAN<br>FAMILY TREE</span>
+            <span class="sheet-line"></span><span class="sheet-line w2"></span><span class="sheet-line w3"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= FAQ ======= -->
+    <section id="faq" class="wrap">
+      <p class="kicker">Questions people actually ask</p>
+      <h2>FAQ</h2>
+      <div class="faq-list">
+        <details open>
+          <summary>Do I need an account to buy?</summary>
+          <p>No — and you never will. Checkout is a guest flow through Stripe: you enter an
+          email, pay, and the files arrive in that inbox within a minute. No password, no
+          profile, no stored card. Your email is used to deliver your files and for nothing else.</p>
+        </details>
+        <details>
+          <summary>How do the downloads arrive?</summary>
+          <p>By email, as a download link to one ZIP containing the US Letter PDF, the A4 PDF,
+          the phone wallpaper, a START HERE guide and your license. Lost the email? Write to us
+          with the address you used and we'll re-send it.</p>
+        </details>
+        <details>
+          <summary>How should I print it?</summary>
+          <p>At <b>100% scale — not "fit to page."</b> The pages are rendered at 400 DPI
+          (above the 300 print standard), so they stay crisp on home printers and print shops
+          alike. We recommend 32 lb+ cardstock or matte photo paper, color on.</p>
+        </details>
+        <details>
+          <summary>Is this AI-generated?</summary>
+          <p>The layouts, research, writing and information design are ours, made by hand as
+          vector artwork. Our <em>videos</em> use AI-assisted illustration and narration — we're
+          open about that everywhere. Every product page states exactly how it was made.</p>
+        </details>
+        <details>
+          <summary>Can I use it in my classroom?</summary>
+          <p>Yes — the license covers personal use and single-classroom use. It doesn't cover
+          resale, redistribution, or print-on-demand. Teachers: if you need a multi-class
+          license, just email us; we're friendly about it.</p>
+        </details>
+        <details>
+          <summary>Is the history actually accurate?</summary>
+          <p>Every claim is checked against sources before it ships, variant myths are flagged
+          as variants (Greek mythology has no single canon — we tell you when traditions
+          disagree), and each bundle includes its own sources page. If you catch an error,
+          email us — we fix and re-issue, and you get the corrected file free.</p>
+        </details>
+        <details>
+          <summary>Refunds?</summary>
+          <p>Digital files can't be "returned," but if something's broken, misdescribed, or
+          won't print right, write to us within 14 days and we'll make it right — fixed file
+          or refund, your pick.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="kicker light">Say hello</p>
+        <h2>Contact</h2>
+        <p class="contact-sub">Corrections, classroom licenses, collaborations, or just an
+        argument about the <em>Iliad</em> — all welcome.</p>
+        <div class="contact-cards">
+          <a class="ccard" href="mailto:discoverydaily365@gmail.com">
+            <span class="ccard-k">Email</span>
+            <span class="ccard-v">discoverydaily365@gmail.com</span>
+          </a>
+          <a class="ccard" href="https://www.facebook.com/profile.php?id=61578398625337" target="_blank" rel="noopener">
+            <span class="ccard-k">Facebook</span>
+            <span class="ccard-v">Discovery Daily 365 · Reels daily</span>
+          </a>
+          <a class="ccard" href="https://www.youtube.com/@DiscoveryDaily365" target="_blank" rel="noopener">
+            <span class="ccard-k">YouTube</span>
+            <span class="ccard-v">@DiscoveryDaily365</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="wrap foot-inner">
+      <div>
+        <a class="brand foot-brand" href="#top"><span class="brand-dot"></span>Discovery<b>Daily</b>365</a>
+        <p class="foot-tag">History, drawn daily. Est. 2026.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#features">Features</a>
+        <a href="#shop">Shop</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refunds.html">Refunds</a>
+      </div>
+      <p class="foot-fine">© 2026 Discovery Daily 365. Myths are public domain; this research,
+      writing and design are not. Guest checkout via Stripe — we never see or store card details.</p>
+    </div>
+  </footer>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/globe.js"></script>
+  <script type="module" src="js/dot.js"></script>
+  <noscript><style>#dot-layer{display:none}</style></noscript>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
